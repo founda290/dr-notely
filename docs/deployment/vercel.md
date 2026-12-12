@@ -10,7 +10,7 @@ The Dr Notely monorepo is connected to the Vercel team `brave290's projects` (`t
 | Web application | `dr-notely-web`     | `prj_KUndY2cxRAAxzLEvLg2LAP4XAb7K` | `apps/web`     | Next.js   | 24.x         |
 | API             | `dr-notely-api`     | `prj_di8HuN5nMssIPbLcKDa8jnflAOJr` | `apps/api`     | Node      | 24.x         |
 
-All three projects are linked to the `main` production branch. They are connected for automatic Git deployments, but no deployment was triggered while the app directories are still foundation placeholders.
+All three projects are linked to the `main` production branch. Preview deployments are disabled for all three projects; only production deployment behavior remains enabled. They are connected for automatic Git deployments, but no deployment was triggered while the app directories are still foundation placeholders.
 
 ## Environment boundaries
 
