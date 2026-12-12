@@ -1,0 +1,23 @@
+# Implementation checklist
+
+## Phase 0 — Foundation
+
+- [x] Public repository created
+- [x] Product specification preserved in `docs/`
+- [x] pnpm workspace and TypeScript project references
+- [x] Shared environment and health-response validation
+- [x] Runnable API health endpoint
+- [x] Unit and API smoke tests
+- [x] Initial architecture decision record
+- [x] Basic CI workflow
+- [x] Supplied vector logo kit integrated
+- [x] Brand usage guidance documented
+
+## Next milestones
+
+- [ ] Shared design tokens and brand assets
+- [ ] Database schema, migrations, and local development strategy
+- [ ] Authentication boundary and account lifecycle
+- [ ] API error, logging, and request-correlation conventions
+- [ ] Web and landing application shells
+- [ ] Android/Expo application shell

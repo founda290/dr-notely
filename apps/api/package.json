@@ -1,0 +1,19 @@
+{
+  "name": "@dr-notely/api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "DR_NOTELY_START_SERVER=true tsx src/server.ts",
+    "start": "DR_NOTELY_START_SERVER=true node dist/server.js",
+    "typecheck": "tsc -b --pretty false",
+    "test": "node --test --import tsx src/server.test.ts"
+  },
+  "dependencies": {
+    "@dr-notely/validation": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.3"
+  }
+}
