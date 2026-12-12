@@ -12,11 +12,12 @@
 - [x] Basic CI workflow
 - [x] Supplied vector logo kit integrated
 - [x] Brand usage guidance documented
+- [x] Dedicated Neon project connected and inspected
 
 ## Next milestones
 
 - [ ] Shared design tokens and brand assets
-- [ ] Database schema, migrations, and local development strategy
+- [ ] Database schema, migrations, and local development strategy (Neon project ready)
 - [ ] Authentication boundary and account lifecycle
 - [ ] API error, logging, and request-correlation conventions
 - [ ] Web and landing application shells
