@@ -13,6 +13,8 @@
 - [x] Supplied vector logo kit integrated
 - [x] Brand usage guidance documented
 - [x] Dedicated Neon project connected and inspected
+- [x] Vercel projects linked for landing, web, and API
+- [x] Encrypted API database environment configured in Vercel
 
 ## Next milestones
 
@@ -20,5 +22,5 @@
 - [ ] Database schema, migrations, and local development strategy (Neon project ready)
 - [ ] Authentication boundary and account lifecycle
 - [ ] API error, logging, and request-correlation conventions
-- [ ] Web and landing application shells
+- [ ] Web and landing application shells (Vercel projects ready)
 - [ ] Android/Expo application shell
