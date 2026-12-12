@@ -1,4 +1,17 @@
 {
   "files": [],
-  "references": [{ "path": "packages/validation" }, { "path": "apps/api" }]
+  "references": [
+    {
+      "path": "packages/validation"
+    },
+    {
+      "path": "packages/design-tokens"
+    },
+    {
+      "path": "packages/database"
+    },
+    {
+      "path": "apps/api"
+    }
+  ]
 }

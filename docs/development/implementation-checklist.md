@@ -18,9 +18,9 @@
 
 ## Next milestones
 
-- [ ] Shared design tokens and brand assets
-- [ ] Database schema, migrations, and local development strategy (Neon project ready)
+- [x] Shared design tokens and brand assets
+- [x] Database schema, migrations, and local development strategy (Neon project ready; migration not yet applied)
 - [ ] Authentication boundary and account lifecycle
 - [ ] API error, logging, and request-correlation conventions
-- [ ] Web and landing application shells (Vercel projects ready)
-- [ ] Android/Expo application shell
+- [x] Web and landing application shells (Vercel projects ready)
+- [x] Android/Expo application shell
